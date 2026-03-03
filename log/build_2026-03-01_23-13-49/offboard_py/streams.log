@@ -1,0 +1,39 @@
+[0.410s] Invoking command in '/home/luke/ros2_ws/src/offboard_py': AMENT_PREFIX_PATH=/home/luke/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/luke/ros2_ws/install/px4_msgs LD_LIBRARY_PATH=/home/luke/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/luke/ros2_ws/build/offboard_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/luke/ros2_ws/install/offboard_py/lib/python3.10/site-packages:/home/luke/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/offboard_py build --build-base /home/luke/ros2_ws/build/offboard_py/build install --record /home/luke/ros2_ws/build/offboard_py/install.log --single-version-externally-managed install_data
+[0.565s] running egg_info
+[0.575s] writing ../../build/offboard_py/offboard_py.egg-info/PKG-INFO
+[0.575s] writing dependency_links to ../../build/offboard_py/offboard_py.egg-info/dependency_links.txt
+[0.575s] writing entry points to ../../build/offboard_py/offboard_py.egg-info/entry_points.txt
+[0.575s] writing requirements to ../../build/offboard_py/offboard_py.egg-info/requires.txt
+[0.575s] writing top-level names to ../../build/offboard_py/offboard_py.egg-info/top_level.txt
+[0.594s] reading manifest file '../../build/offboard_py/offboard_py.egg-info/SOURCES.txt'
+[0.595s] writing manifest file '../../build/offboard_py/offboard_py.egg-info/SOURCES.txt'
+[0.595s] running build
+[0.595s] running build_py
+[0.595s] copying offboard_py/__init__.py -> /home/luke/ros2_ws/build/offboard_py/build/lib/offboard_py
+[0.595s] copying offboard_py/flight_and_vision.py -> /home/luke/ros2_ws/build/offboard_py/build/lib/offboard_py
+[0.595s] copying offboard_py/vision_debug.py -> /home/luke/ros2_ws/build/offboard_py/build/lib/offboard_py
+[0.595s] copying offboard_py/vision_offboard.py -> /home/luke/ros2_ws/build/offboard_py/build/lib/offboard_py
+[0.595s] copying offboard_py/simple_takeoff_hover.py -> /home/luke/ros2_ws/build/offboard_py/build/lib/offboard_py
+[0.596s] running install
+[0.598s] running install_lib
+[0.608s] copying /home/luke/ros2_ws/build/offboard_py/build/lib/offboard_py/flight_and_vision.py -> /home/luke/ros2_ws/install/offboard_py/lib/python3.10/site-packages/offboard_py
+[0.608s] copying /home/luke/ros2_ws/build/offboard_py/build/lib/offboard_py/vision_debug.py -> /home/luke/ros2_ws/install/offboard_py/lib/python3.10/site-packages/offboard_py
+[0.608s] copying /home/luke/ros2_ws/build/offboard_py/build/lib/offboard_py/vision_offboard.py -> /home/luke/ros2_ws/install/offboard_py/lib/python3.10/site-packages/offboard_py
+[0.608s] copying /home/luke/ros2_ws/build/offboard_py/build/lib/offboard_py/simple_takeoff_hover.py -> /home/luke/ros2_ws/install/offboard_py/lib/python3.10/site-packages/offboard_py
+[0.609s] byte-compiling /home/luke/ros2_ws/install/offboard_py/lib/python3.10/site-packages/offboard_py/flight_and_vision.py to flight_and_vision.cpython-310.pyc
+[0.610s] byte-compiling /home/luke/ros2_ws/install/offboard_py/lib/python3.10/site-packages/offboard_py/vision_debug.py to vision_debug.cpython-310.pyc
+[0.611s] byte-compiling /home/luke/ros2_ws/install/offboard_py/lib/python3.10/site-packages/offboard_py/vision_offboard.py to vision_offboard.cpython-310.pyc
+[0.613s] byte-compiling /home/luke/ros2_ws/install/offboard_py/lib/python3.10/site-packages/offboard_py/simple_takeoff_hover.py to simple_takeoff_hover.cpython-310.pyc
+[0.614s] running install_data
+[0.614s] copying resource/offboard_py -> /home/luke/ros2_ws/install/offboard_py/share/ament_index/resource_index/packages
+[0.614s] copying package.xml -> /home/luke/ros2_ws/install/offboard_py/share/offboard_py
+[0.615s] running install_egg_info
+[0.624s] removing '/home/luke/ros2_ws/install/offboard_py/lib/python3.10/site-packages/offboard_py-0.0.0-py3.10.egg-info' (and everything under it)
+[0.624s] Copying ../../build/offboard_py/offboard_py.egg-info to /home/luke/ros2_ws/install/offboard_py/lib/python3.10/site-packages/offboard_py-0.0.0-py3.10.egg-info
+[0.625s] running install_scripts
+[0.644s] Installing flight_and_vision script to /home/luke/ros2_ws/install/offboard_py/lib/offboard_py
+[0.644s] Installing simple_takeoff_hover script to /home/luke/ros2_ws/install/offboard_py/lib/offboard_py
+[0.644s] Installing vision_debug script to /home/luke/ros2_ws/install/offboard_py/lib/offboard_py
+[0.644s] Installing vision_offboard script to /home/luke/ros2_ws/install/offboard_py/lib/offboard_py
+[0.645s] writing list of installed files to '/home/luke/ros2_ws/build/offboard_py/install.log'
+[0.660s] Invoked command in '/home/luke/ros2_ws/src/offboard_py' returned '0': AMENT_PREFIX_PATH=/home/luke/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/luke/ros2_ws/install/px4_msgs LD_LIBRARY_PATH=/home/luke/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/luke/ros2_ws/build/offboard_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/luke/ros2_ws/install/offboard_py/lib/python3.10/site-packages:/home/luke/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/offboard_py build --build-base /home/luke/ros2_ws/build/offboard_py/build install --record /home/luke/ros2_ws/build/offboard_py/install.log --single-version-externally-managed install_data

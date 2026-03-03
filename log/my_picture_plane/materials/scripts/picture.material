@@ -1,0 +1,15 @@
+material PictureMaterial
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture ../textures/green_circle.png
+        filtering anisotropic
+        max_anisotropy 8
+      }
+    }
+  }
+}

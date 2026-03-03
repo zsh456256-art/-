@@ -1,0 +1,29 @@
+<?xml version="1.0" ?>
+<sdf version="1.5">
+  <model name='iris_depth_camera'>
+
+    <!-- 主体无人机 -->
+    <include>
+      <uri>model://iris</uri>
+    </include>
+
+    <!-- 相机模型：只设置位置，不设置旋转 -->
+    <include>
+      <uri>model://depth_camera</uri>
+      <!-- x y z roll pitch yaw -->
+      <pose>0 0 -0.15 0 0 0</pose>
+    </include>
+
+    <!-- 关节：决定最终朝向（关键） -->
+    <joint name="depth_camera_joint" type="fixed">
+      <child>depth_camera::link</child>
+      <parent>iris::base_link</parent>
+
+      <!-- 通过 joint pose 设置相机朝向 -->
+      <pose>0 0 0 -1.5708 0 0</pose>
+      <!-- roll = -90° → 朝下 -->
+    </joint>
+
+  </model>
+</sdf>
+

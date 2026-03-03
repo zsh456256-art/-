@@ -1,0 +1,147 @@
+[0.008s] Invoking command in '/home/luke/ros2_ws/build/px4_ros_com': CMAKE_PREFIX_PATH=/home/luke/ros2_ws/install/px4_msgs:/home/luke/ros2_ws/install/px4_ros_com:/opt/ros/humble LD_LIBRARY_PATH=/home/luke/ros2_ws/install/px4_msgs/lib:/home/luke/ros2_ws/install/px4_ros_com/lib:/usr/local/cuda-12.2/lib64:/home/luke/PX4-Autopilot/build/px4_sitl_default/lib:/home/luke/PX4-Autopilot/build/px4_sitl_default/src/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/luke/ros2_ws/src/px4_ros_com -DCMAKE_INSTALL_PREFIX=/home/luke/ros2_ws/install/px4_ros_com
+[0.050s] -- The C compiler identification is GNU 11.4.0
+[0.097s] -- The CXX compiler identification is GNU 11.4.0
+[0.103s] -- Detecting C compiler ABI info
+[0.166s] -- Detecting C compiler ABI info - done
+[0.171s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.171s] -- Detecting C compile features
+[0.172s] -- Detecting C compile features - done
+[0.174s] -- Detecting CXX compiler ABI info
+[0.241s] -- Detecting CXX compiler ABI info - done
+[0.247s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.247s] -- Detecting CXX compile features
+[0.247s] -- Detecting CXX compile features - done
+[0.249s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.531s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.592s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.614s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.617s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.622s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.630s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.640s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.650s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[0.657s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.658s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.678s] -- Found px4_msgs: 2.0.1 (/home/luke/ros2_ws/install/px4_msgs/share/px4_msgs/cmake)
+[0.687s] -- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)
+[0.717s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.720s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.804s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.833s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.868s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.874s] -- Looking for pthread.h
+[0.947s] -- Looking for pthread.h - found
+[0.947s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.004s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.005s] -- Found Threads: TRUE  
+[1.045s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.058s] -- Found rclpy: 3.3.19 (/opt/ros/humble/share/rclpy/cmake)
+[1.064s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.147s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.149s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.149s] -- Configured cppcheck include dirs: /home/luke/ros2_ws/src/px4_ros_com/include;$<BUILD_INTERFACE:/home/luke/ros2_ws/src/px4_ros_com/include/px4_ros_com>
+[1.149s] -- Configured cppcheck exclude dirs and/or files: 
+[1.152s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.152s] -- Configured cpplint exclude dirs and/or files: 
+[1.152s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.153s] -- Added test 'lint_cmake' to check CMake code style
+[1.154s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.156s] -- Added test 'uncrustify' to check C / C++ code style
+[1.156s] -- Configured uncrustify additional arguments: 
+[1.157s] -- Added test 'xmllint' to check XML markup files
+[1.158s] -- Configuring done
+[1.172s] -- Generating done
+[1.179s] -- Build files have been written to: /home/luke/ros2_ws/build/px4_ros_com
+[1.186s] Invoked command in '/home/luke/ros2_ws/build/px4_ros_com' returned '0': CMAKE_PREFIX_PATH=/home/luke/ros2_ws/install/px4_msgs:/home/luke/ros2_ws/install/px4_ros_com:/opt/ros/humble LD_LIBRARY_PATH=/home/luke/ros2_ws/install/px4_msgs/lib:/home/luke/ros2_ws/install/px4_ros_com/lib:/usr/local/cuda-12.2/lib64:/home/luke/PX4-Autopilot/build/px4_sitl_default/lib:/home/luke/PX4-Autopilot/build/px4_sitl_default/src/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/luke/ros2_ws/src/px4_ros_com -DCMAKE_INSTALL_PREFIX=/home/luke/ros2_ws/install/px4_ros_com
+[1.186s] Invoking command in '/home/luke/ros2_ws/build/px4_ros_com': CMAKE_PREFIX_PATH=/home/luke/ros2_ws/install/px4_msgs:/home/luke/ros2_ws/install/px4_ros_com:/opt/ros/humble LD_LIBRARY_PATH=/home/luke/ros2_ws/install/px4_msgs/lib:/home/luke/ros2_ws/install/px4_ros_com/lib:/usr/local/cuda-12.2/lib64:/home/luke/PX4-Autopilot/build/px4_sitl_default/lib:/home/luke/PX4-Autopilot/build/px4_sitl_default/src/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/luke/ros2_ws/build/px4_ros_com -- -j24 -l24
+[1.239s] [  8%] [32mBuilding CXX object CMakeFiles/vehicle_gps_position_listener.dir/src/examples/listeners/vehicle_gps_position_listener.cpp.o[0m
+[1.239s] [ 16%] [32mBuilding CXX object CMakeFiles/offboard_control.dir/src/examples/offboard/offboard_control.cpp.o[0m
+[1.239s] [ 25%] [32mBuilding CXX object CMakeFiles/frame_transforms.dir/src/lib/frame_transforms.cpp.o[0m
+[1.240s] [ 33%] [32mBuilding CXX object CMakeFiles/debug_vect_advertiser.dir/src/examples/advertisers/debug_vect_advertiser.cpp.o[0m
+[1.241s] [ 41%] [32mBuilding CXX object CMakeFiles/sensor_combined_listener.dir/src/examples/listeners/sensor_combined_listener.cpp.o[0m
+[1.242s] [ 50%] [32mBuilding CXX object CMakeFiles/offboard_control_srv.dir/src/examples/offboard/offboard_control_srv.cpp.o[0m
+[1.252s] [ 50%] Built target ament_cmake_python_copy_px4_ros_com
+[1.429s] running egg_info
+[1.439s] creating px4_ros_com.egg-info
+[1.439s] writing px4_ros_com.egg-info/PKG-INFO
+[1.440s] writing dependency_links to px4_ros_com.egg-info/dependency_links.txt
+[1.440s] writing top-level names to px4_ros_com.egg-info/top_level.txt
+[1.440s] writing manifest file 'px4_ros_com.egg-info/SOURCES.txt'
+[1.474s] reading manifest file 'px4_ros_com.egg-info/SOURCES.txt'
+[1.474s] writing manifest file 'px4_ros_com.egg-info/SOURCES.txt'
+[1.500s] [ 50%] Built target ament_cmake_python_build_px4_ros_com_egg
+[4.427s] [ 58%] [32m[1mLinking CXX executable debug_vect_advertiser[0m
+[4.586s] [ 58%] Built target debug_vect_advertiser
+[4.927s] [ 66%] [32m[1mLinking CXX executable offboard_control[0m
+[5.095s] [ 66%] Built target offboard_control
+[5.482s] [ 75%] [32m[1mLinking CXX executable offboard_control_srv[0m
+[5.660s] [ 75%] Built target offboard_control_srv
+[6.143s] [ 83%] [32m[1mLinking CXX shared library libframe_transforms.so[0m
+[6.330s] [ 83%] Built target frame_transforms
+[6.967s] [ 91%] [32m[1mLinking CXX executable vehicle_gps_position_listener[0m
+[7.003s] [100%] [32m[1mLinking CXX executable sensor_combined_listener[0m
+[7.224s] [100%] Built target vehicle_gps_position_listener
+[7.261s] [100%] Built target sensor_combined_listener
+[7.269s] Invoked command in '/home/luke/ros2_ws/build/px4_ros_com' returned '0': CMAKE_PREFIX_PATH=/home/luke/ros2_ws/install/px4_msgs:/home/luke/ros2_ws/install/px4_ros_com:/opt/ros/humble LD_LIBRARY_PATH=/home/luke/ros2_ws/install/px4_msgs/lib:/home/luke/ros2_ws/install/px4_ros_com/lib:/usr/local/cuda-12.2/lib64:/home/luke/PX4-Autopilot/build/px4_sitl_default/lib:/home/luke/PX4-Autopilot/build/px4_sitl_default/src/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/luke/ros2_ws/build/px4_ros_com -- -j24 -l24
+[7.271s] Invoking command in '/home/luke/ros2_ws/build/px4_ros_com': CMAKE_PREFIX_PATH=/home/luke/ros2_ws/install/px4_msgs:/home/luke/ros2_ws/install/px4_ros_com:/opt/ros/humble LD_LIBRARY_PATH=/home/luke/ros2_ws/install/px4_msgs/lib:/home/luke/ros2_ws/install/px4_ros_com/lib:/usr/local/cuda-12.2/lib64:/home/luke/PX4-Autopilot/build/px4_sitl_default/lib:/home/luke/PX4-Autopilot/build/px4_sitl_default/src/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/luke/ros2_ws/build/px4_ros_com
+[7.277s] -- Install configuration: ""
+[7.277s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/sensor_combined_listener
+[7.280s] -- Set runtime path of "/home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/sensor_combined_listener" to ""
+[7.280s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/vehicle_gps_position_listener
+[7.282s] -- Set runtime path of "/home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/vehicle_gps_position_listener" to ""
+[7.282s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/debug_vect_advertiser
+[7.283s] -- Set runtime path of "/home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/debug_vect_advertiser" to ""
+[7.283s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/offboard_control
+[7.283s] -- Set runtime path of "/home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/offboard_control" to ""
+[7.284s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/offboard_control_srv
+[7.284s] -- Set runtime path of "/home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/offboard_control_srv" to ""
+[7.284s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/library_path.sh
+[7.284s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/library_path.dsv
+[7.284s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/include/px4_ros_com
+[7.285s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/include/px4_ros_com/frame_transforms.h
+[7.285s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/lib/libframe_transforms.so
+[7.286s] -- Set runtime path of "/home/luke/ros2_ws/install/px4_ros_com/lib/libframe_transforms.so" to ""
+[7.286s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//launch
+[7.286s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//launch/offboard_control_launch.yaml
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//launch/sensor_combined_listener.launch.py
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//test
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//test/__init__.py
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//test/test_output.py
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//test/pipeline_io_test.py
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//test/test_input.py
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/pythonpath.sh
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/pythonpath.dsv
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/SOURCES.txt
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/PKG-INFO
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/dependency_links.txt
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/top_level.txt
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com/module_to_import.py
+[7.287s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com/__init__.py
+[7.315s] Listing '/home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com'...
+[7.315s] Compiling '/home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com/__init__.py'...
+[7.315s] Compiling '/home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com/module_to_import.py'...
+[7.318s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/offboard_control.py
+[7.318s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/ament_index/resource_index/package_run_dependencies/px4_ros_com
+[7.318s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/ament_index/resource_index/parent_prefix_path/px4_ros_com
+[7.318s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/ament_prefix_path.sh
+[7.318s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/ament_prefix_path.dsv
+[7.318s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/path.sh
+[7.318s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/path.dsv
+[7.318s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/local_setup.bash
+[7.319s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/local_setup.sh
+[7.319s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/local_setup.zsh
+[7.319s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/local_setup.dsv
+[7.319s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.dsv
+[7.319s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/ament_index/resource_index/packages/px4_ros_com
+[7.319s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/export_frame_transformsExport.cmake
+[7.319s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/export_frame_transformsExport-noconfig.cmake
+[7.319s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_dependencies-extras.cmake
+[7.319s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_targets-extras.cmake
+[7.319s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_include_directories-extras.cmake
+[7.319s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_libraries-extras.cmake
+[7.319s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/px4_ros_comConfig.cmake
+[7.319s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/px4_ros_comConfig-version.cmake
+[7.319s] -- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.xml
+[7.321s] Invoked command in '/home/luke/ros2_ws/build/px4_ros_com' returned '0': CMAKE_PREFIX_PATH=/home/luke/ros2_ws/install/px4_msgs:/home/luke/ros2_ws/install/px4_ros_com:/opt/ros/humble LD_LIBRARY_PATH=/home/luke/ros2_ws/install/px4_msgs/lib:/home/luke/ros2_ws/install/px4_ros_com/lib:/usr/local/cuda-12.2/lib64:/home/luke/PX4-Autopilot/build/px4_sitl_default/lib:/home/luke/PX4-Autopilot/build/px4_sitl_default/src/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/luke/ros2_ws/build/px4_ros_com

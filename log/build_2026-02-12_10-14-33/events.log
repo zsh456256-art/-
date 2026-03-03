@@ -1,0 +1,130 @@
+[0.000000] (-) TimerEvent: {}
+[0.000599] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.000632] (px4_ros_com) JobQueued: {'identifier': 'px4_ros_com', 'dependencies': OrderedDict([('px4_msgs', '/home/luke/ros2_ws/install/px4_msgs')])}
+[0.000662] (px4_ros_com) JobStarted: {'identifier': 'px4_ros_com'}
+[0.009911] (px4_ros_com) JobProgress: {'identifier': 'px4_ros_com', 'progress': 'cmake'}
+[0.010683] (px4_ros_com) JobProgress: {'identifier': 'px4_ros_com', 'progress': 'build'}
+[0.011522] (px4_ros_com) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/luke/ros2_ws/build/px4_ros_com', '--', '-j24', '-l24'], 'cwd': '/home/luke/ros2_ws/build/px4_ros_com', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'luke'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/luke/ros2_ws/install/px4_msgs/lib:/usr/local/cuda-12.2/lib64:/home/luke/PX4-Autopilot/build/px4_sitl_default/lib:/home/luke/PX4-Autopilot/build/px4_sitl_default/src/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/luke'), ('OLDPWD', '/home/luke'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1831'), ('SYSTEMD_EXEC_PID', '2446'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '12211'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'luke'), ('JOURNAL_STREAM', '8:29813'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'luke'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/luke/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-12.2/bin:/opt/ros/humble/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/luke/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lukes:@/tmp/.ICE-unix/2187,unix/lukes:/tmp/.ICE-unix/2187'), ('INVOCATION_ID', '6b9463109f5444b5be77f33fb0affaf0'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/luke/ros2_ws/install/px4_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:2b6b5782-15d9-4666-aa86-fed2c1234e4c'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/luke/ros2_ws/build/px4_ros_com'), ('CUDA_HOME', '/usr/local/cuda-12.2'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/luke/PX4-Autopilot/build/px4_sitl_default/src/lib'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/luke/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/luke/ros2_ws/install/px4_msgs:/opt/ros/humble')]), 'shell': False}
+[0.079407] (px4_ros_com) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target frame_transforms\x1b[0m\n'}
+[0.079839] (px4_ros_com) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target sensor_combined_listener\x1b[0m\n'}
+[0.080045] (px4_ros_com) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target offboard_control\x1b[0m\n'}
+[0.080177] (px4_ros_com) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target vehicle_gps_position_listener\x1b[0m\n'}
+[0.080305] (px4_ros_com) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target debug_vect_advertiser\x1b[0m\n'}
+[0.080501] (px4_ros_com) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target offboard_control_srv\x1b[0m\n'}
+[0.099902] (-) TimerEvent: {}
+[0.108283] (px4_ros_com) StdoutLine: {'line': b'[  0%] Built target ament_cmake_python_copy_px4_ros_com\n'}
+[0.108777] (px4_ros_com) StdoutLine: {'line': b'[ 16%] Built target sensor_combined_listener\n'}
+[0.109177] (px4_ros_com) StdoutLine: {'line': b'[ 33%] Built target frame_transforms\n'}
+[0.109635] (px4_ros_com) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/offboard_control.dir/src/examples/offboard/offboard_control.cpp.o\x1b[0m\n'}
+[0.110209] (px4_ros_com) StdoutLine: {'line': b'[ 58%] Built target offboard_control_srv\n'}
+[0.112180] (px4_ros_com) StdoutLine: {'line': b'[ 75%] Built target vehicle_gps_position_listener\n'}
+[0.114163] (px4_ros_com) StdoutLine: {'line': b'[ 91%] Built target debug_vect_advertiser\n'}
+[0.200024] (-) TimerEvent: {}
+[0.286334] (px4_ros_com) StdoutLine: {'line': b'running egg_info\n'}
+[0.296554] (px4_ros_com) StdoutLine: {'line': b'writing px4_ros_com.egg-info/PKG-INFO\n'}
+[0.296867] (px4_ros_com) StdoutLine: {'line': b'writing dependency_links to px4_ros_com.egg-info/dependency_links.txt\n'}
+[0.297159] (px4_ros_com) StdoutLine: {'line': b'writing top-level names to px4_ros_com.egg-info/top_level.txt\n'}
+[0.300109] (-) TimerEvent: {}
+[0.330005] (px4_ros_com) StdoutLine: {'line': b"reading manifest file 'px4_ros_com.egg-info/SOURCES.txt'\n"}
+[0.330901] (px4_ros_com) StdoutLine: {'line': b"writing manifest file 'px4_ros_com.egg-info/SOURCES.txt'\n"}
+[0.355988] (px4_ros_com) StdoutLine: {'line': b'[ 91%] Built target ament_cmake_python_build_px4_ros_com_egg\n'}
+[0.400268] (-) TimerEvent: {}
+[0.500612] (-) TimerEvent: {}
+[0.601092] (-) TimerEvent: {}
+[0.701489] (-) TimerEvent: {}
+[0.801834] (-) TimerEvent: {}
+[0.902151] (-) TimerEvent: {}
+[1.002461] (-) TimerEvent: {}
+[1.102730] (-) TimerEvent: {}
+[1.203012] (-) TimerEvent: {}
+[1.303382] (-) TimerEvent: {}
+[1.403694] (-) TimerEvent: {}
+[1.504074] (-) TimerEvent: {}
+[1.604359] (-) TimerEvent: {}
+[1.704665] (-) TimerEvent: {}
+[1.804981] (-) TimerEvent: {}
+[1.905207] (-) TimerEvent: {}
+[2.005458] (-) TimerEvent: {}
+[2.105767] (-) TimerEvent: {}
+[2.206017] (-) TimerEvent: {}
+[2.306282] (-) TimerEvent: {}
+[2.406520] (-) TimerEvent: {}
+[2.506800] (-) TimerEvent: {}
+[2.607064] (-) TimerEvent: {}
+[2.707339] (-) TimerEvent: {}
+[2.807666] (-) TimerEvent: {}
+[2.907951] (-) TimerEvent: {}
+[3.008217] (-) TimerEvent: {}
+[3.108519] (-) TimerEvent: {}
+[3.208830] (-) TimerEvent: {}
+[3.309089] (-) TimerEvent: {}
+[3.409347] (-) TimerEvent: {}
+[3.509628] (-) TimerEvent: {}
+[3.609918] (-) TimerEvent: {}
+[3.710222] (-) TimerEvent: {}
+[3.810506] (-) TimerEvent: {}
+[3.910919] (-) TimerEvent: {}
+[3.964221] (px4_ros_com) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable offboard_control\x1b[0m\n'}
+[4.011074] (-) TimerEvent: {}
+[4.111398] (-) TimerEvent: {}
+[4.176101] (px4_ros_com) StdoutLine: {'line': b'[100%] Built target offboard_control\n'}
+[4.187235] (px4_ros_com) CommandEnded: {'returncode': 0}
+[4.187979] (px4_ros_com) JobProgress: {'identifier': 'px4_ros_com', 'progress': 'install'}
+[4.196737] (px4_ros_com) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/luke/ros2_ws/build/px4_ros_com'], 'cwd': '/home/luke/ros2_ws/build/px4_ros_com', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'luke'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/luke/ros2_ws/install/px4_msgs/lib:/usr/local/cuda-12.2/lib64:/home/luke/PX4-Autopilot/build/px4_sitl_default/lib:/home/luke/PX4-Autopilot/build/px4_sitl_default/src/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/luke'), ('OLDPWD', '/home/luke'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1831'), ('SYSTEMD_EXEC_PID', '2446'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '12211'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'luke'), ('JOURNAL_STREAM', '8:29813'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'luke'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/home/luke/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/usr/local/cuda-12.2/bin:/opt/ros/humble/bin:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/luke/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/lukes:@/tmp/.ICE-unix/2187,unix/lukes:/tmp/.ICE-unix/2187'), ('INVOCATION_ID', '6b9463109f5444b5be77f33fb0affaf0'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/luke/ros2_ws/install/px4_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:2b6b5782-15d9-4666-aa86-fed2c1234e4c'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/luke/ros2_ws/build/px4_ros_com'), ('CUDA_HOME', '/usr/local/cuda-12.2'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/home/luke/PX4-Autopilot/build/px4_sitl_default/src/lib'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/luke/ros2_ws/install/px4_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/luke/ros2_ws/install/px4_msgs:/opt/ros/humble')]), 'shell': False}
+[4.203272] (px4_ros_com) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.204227] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/sensor_combined_listener\n'}
+[4.204644] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/vehicle_gps_position_listener\n'}
+[4.205025] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/debug_vect_advertiser\n'}
+[4.205397] (px4_ros_com) StdoutLine: {'line': b'-- Installing: /home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/offboard_control\n'}
+[4.207079] (px4_ros_com) StdoutLine: {'line': b'-- Set runtime path of "/home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/offboard_control" to ""\n'}
+[4.207523] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/offboard_control_srv\n'}
+[4.207614] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/library_path.sh\n'}
+[4.207659] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/library_path.dsv\n'}
+[4.207726] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/include/px4_ros_com\n'}
+[4.207796] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/include/px4_ros_com/frame_transforms.h\n'}
+[4.207985] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/lib/libframe_transforms.so\n'}
+[4.208075] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//launch\n'}
+[4.208153] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//launch/offboard_control_launch.yaml\n'}
+[4.208235] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//launch/sensor_combined_listener.launch.py\n'}
+[4.208284] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//test\n'}
+[4.208336] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//test/__init__.py\n'}
+[4.208419] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//test/test_output.py\n'}
+[4.208469] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//test/pipeline_io_test.py\n'}
+[4.208516] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com//test/test_input.py\n'}
+[4.208555] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/pythonpath.sh\n'}
+[4.208596] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/pythonpath.dsv\n'}
+[4.208665] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info\n'}
+[4.208708] (px4_ros_com) StdoutLine: {'line': b'-- Installing: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/SOURCES.txt\n'}
+[4.208788] (px4_ros_com) StdoutLine: {'line': b'-- Installing: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/PKG-INFO\n'}
+[4.208829] (px4_ros_com) StdoutLine: {'line': b'-- Installing: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/dependency_links.txt\n'}
+[4.208870] (px4_ros_com) StdoutLine: {'line': b'-- Installing: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com-0.1.0-py3.10.egg-info/top_level.txt\n'}
+[4.208910] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com\n'}
+[4.208956] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com/module_to_import.py\n'}
+[4.209000] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com/__init__.py\n'}
+[4.211484] (-) TimerEvent: {}
+[4.238130] (px4_ros_com) StdoutLine: {'line': b"Listing '/home/luke/ros2_ws/install/px4_ros_com/local/lib/python3.10/dist-packages/px4_ros_com'...\n"}
+[4.241738] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/lib/px4_ros_com/offboard_control.py\n'}
+[4.241805] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/ament_index/resource_index/package_run_dependencies/px4_ros_com\n'}
+[4.241843] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/ament_index/resource_index/parent_prefix_path/px4_ros_com\n'}
+[4.241881] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/ament_prefix_path.sh\n'}
+[4.241916] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/ament_prefix_path.dsv\n'}
+[4.241952] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/path.sh\n'}
+[4.242185] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/environment/path.dsv\n'}
+[4.242253] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/local_setup.bash\n'}
+[4.242298] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/local_setup.sh\n'}
+[4.242338] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/local_setup.zsh\n'}
+[4.242379] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/local_setup.dsv\n'}
+[4.242415] (px4_ros_com) StdoutLine: {'line': b'-- Installing: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.dsv\n'}
+[4.242458] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/ament_index/resource_index/packages/px4_ros_com\n'}
+[4.242493] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/export_frame_transformsExport.cmake\n'}
+[4.242540] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/export_frame_transformsExport-noconfig.cmake\n'}
+[4.242582] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[4.242624] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[4.242696] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[4.242759] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[4.242809] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/px4_ros_comConfig.cmake\n'}
+[4.242856] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/cmake/px4_ros_comConfig-version.cmake\n'}
+[4.242898] (px4_ros_com) StdoutLine: {'line': b'-- Up-to-date: /home/luke/ros2_ws/install/px4_ros_com/share/px4_ros_com/package.xml\n'}
+[4.244268] (px4_ros_com) CommandEnded: {'returncode': 0}
+[4.264777] (px4_ros_com) JobEnded: {'identifier': 'px4_ros_com', 'rc': 0}
+[4.265267] (-) EventReactorShutdown: {}

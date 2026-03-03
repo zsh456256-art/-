@@ -1,0 +1,7 @@
+[console_scripts]
+flight_and_vision = offboard_py.flight_and_vision:main
+simple_takeoff_hover = offboard_py.simple_takeoff_hover:main
+vision_debug = offboard_py.vision_debug:main
+vision_offboard = offboard_py.vision_offboard:main
+vision_search_grid = offboard_py.vision_search_grid:main
+vision_triggered_stop = offboard_py.vision_triggered_stop:main
